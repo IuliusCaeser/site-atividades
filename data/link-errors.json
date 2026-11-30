@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T15:22:32.983Z",
+  "generated_at": "2026-11-30T18:52:34.283Z",
   "checked": 147,
-  "broken": 24,
+  "broken": 23,
   "errors": [
     {
       "tag_id": "CBE_001",
@@ -20,12 +20,6 @@
       "link_key": "ec55f24cd7",
       "motivo": "Falha: UND_ERR_CONNECT_TIMEOUT",
       "desde": "2026-11-18T15:27:56.746Z"
-    },
-    {
-      "tag_id": "PVE_004",
-      "link_key": "d3a6df1e84",
-      "motivo": "Falha: ETIMEDOUT",
-      "desde": "2026-11-28T15:20:23.557Z"
     },
     {
       "tag_id": "PVE_005",
