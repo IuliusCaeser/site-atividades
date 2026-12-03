@@ -1,56 +1,8 @@
 {
-  "generated_at": "2026-12-02T01:52:09.446Z",
+  "generated_at": "2026-12-03T06:48:07.025Z",
   "checked": 147,
-  "broken": 32,
+  "broken": 24,
   "errors": [
-    {
-      "tag_id": "C_007",
-      "link_key": "1f2e0610d2",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_031",
-      "link_key": "424b2f34ed",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_032",
-      "link_key": "922aaff1e2",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_033",
-      "link_key": "922aaff1e2",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_039",
-      "link_key": "424b2f34ed",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_040",
-      "link_key": "6685d36d1f",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_041",
-      "link_key": "488c54dbf1",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
-    {
-      "tag_id": "C_042",
-      "link_key": "a86acf35b0",
-      "motivo": "Falha: UND_ERR_HEADERS_OVERFLOW",
-      "desde": "2026-12-02T01:52:09.446Z"
-    },
     {
       "tag_id": "CBE_001",
       "link_key": "806e632643",
